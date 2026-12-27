@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="sky" x2=".9" y2=".5"><stop stop-color="#427dfd"/><stop offset="1" stop-color="#7fbaff"/></linearGradient>
+    <linearGradient id="shade" x2="1" y2="0"><stop stop-color="#366cef"/><stop offset=".78" stop-color="#366cef" stop-opacity="0"/></linearGradient>
+    <linearGradient id="land" x2="0" y2="1"><stop stop-color="#3779ed"/><stop offset="1" stop-color="#2353d4"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffbde"/><stop offset="1" stop-color="#fff3ca" stop-opacity=".4"/></linearGradient>
+    <path id="pine" d="M0 0l-3 10 1.7-.6L-5 17l2-.7L-7 25l5.8-1v5h2.4v-5L7 25l-4-8.7 2 .7-3.7-7.6L3 10z"/>
+    <path id="bird" d="M0 0q5 0 7 4 2-5 8-6" stroke-linecap="round" stroke-width="1.6" fill="none" stroke="white"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h380v212H0z"/>
+  <circle cx="282" cy="77" r="31" fill="url(#sun)"/>
+  <path d="M193 67q7-5 17-4 6-10 16-2 9-1 15 6m62-18q9-8 19-4 8-7 20 4" fill="#fff" opacity=".33"/>
+  <use href="#bird" x="241" y="38"/>
+  <use href="#bird" transform="translate(220 46) scale(.66)"/>
+  <path fill="#b3daff" d="M0 130L153 94 170 98 218 75 235 85 246 82 264 93 316 75 338 84 380 60v152H0"/>
+  <path fill="#8bbfff" d="M0 115L143 101 168 110 226 90 267 103 293 86 310 90 380 57v155H0"/>
+  <path fill="#5898f8" d="M0 104Q87 127 155 105C217 82 265 137 315 112Q349 92 380 95v117H0"/>
+  <path fill="#4384f0" d="M380 70q-20 12-46 19c-32 8-53 31-115 36L95 163v49h285"/>
+  <g fill="#4080eb">
+    <use href="#pine" x="368" y="53"/><use href="#pine" x="354" y="63"/><use href="#pine" x="342" y="79"/>
+    <use href="#pine" transform="translate(322 81) scale(.62)"/><use href="#pine" transform="translate(331 75) scale(.8)"/>
+  </g>
+  <path fill="url(#land)" d="M0 131q38 2 105-10c65-15 105 16 155 11 50-7 69-19 120-25v105H0"/>
+  <g fill="#3573e8">
+    <use href="#pine" transform="translate(377 54) scale(2.4)"/><use href="#pine" transform="translate(357 75) scale(1.6)"/>
+    <use href="#pine" transform="translate(343 91) scale(.96)"/><use href="#pine" transform="translate(331 82) scale(1.6)"/>
+    <use href="#pine" x="316" y="102"/><use href="#pine" transform="translate(304 99) scale(1.25)"/>
+    <use href="#pine" transform="translate(289 113) scale(.8)"/><use href="#pine" transform="translate(280 113) scale(.72)"/>
+    <use href="#pine" transform="translate(272 118) scale(.6)"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0h380v212H0z"/>
+</svg>
