@@ -1,0 +1,13 @@
+{
+  "name": "轻律 · 饮食与体态记录",
+  "short_name": "轻律",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fc",
+  "theme_color": "#f5f7fc",
+  "icons": [
+    { "src": "./icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
